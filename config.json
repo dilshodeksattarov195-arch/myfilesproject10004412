@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymentsrocess",
+        "uuid": 6437108,
+        "checksum": "gnnwn2"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "production"
+    }
+}
